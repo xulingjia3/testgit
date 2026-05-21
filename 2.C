@@ -2,5 +2,6 @@
 main
 {
 cout>>'ddd';
+cin<<'Aaa';
  //中午
 }
