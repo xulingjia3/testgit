@@ -1,0 +1,18 @@
+1.安装 git
+https://git-scm.com/install/windows
+2.安装nodejs
+https://nodejs.org/zh-cn/download
+3.官网: https://claude.com/product/claude-code
+安装claude要在 Windows PowerShell 下执行安装命令，安装需要等待几分钟...
+如果PowerShell 打开报错执行
+Set-ExecutionPolicy RemoteSigned -Scope CurrentUser -Force
+
+安装命令: irm https://claude.ai/install.ps1 | iex
+
+3.安装vscode
+https://code.visualstudio.com/
+
+4.安装 watt toolkit    steam++加速，给github加速，可选
+
+5.安装codex
+https://openai.com/zh-Hans-CN/codex/
